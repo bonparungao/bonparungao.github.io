@@ -1,0 +1,31 @@
+.br-archive-note {
+  background: #0f1c24;
+  color: #f3f7f6;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: center;
+  padding: 10px 16px;
+}
+.br-archive-note p { margin: 0; }
+.br-archive-note a { color: #5eead4; font-weight: 700; }
+.br-archive-note a:hover { color: #99f6e4; }
+.br-archive-inert { pointer-events: none !important; cursor: not-allowed !important; }
+button[disabled].product-form__submit,
+button[disabled].cart__checkout-button { opacity: 0.55; }
+.br-archive-form-note { margin: 8px 0 0; font-size: 0.95rem; }
+shopify-accelerated-checkout,
+shopify-accelerated-checkout-cart,
+.shopify-payment-button { display: none !important; }
+/* The theme waits for a script to add .menu-opening. Show the drawer from the open details element. */
+.js details[open] > .menu-drawer,
+details[open] > .menu-drawer {
+  transform: translate(0) !important;
+  visibility: visible !important;
+}
+.js menu-drawer > details[open] > summary::before,
+.js menu-drawer > details[open]:not(.menu-opening) > summary::before {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
