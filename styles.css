@@ -320,6 +320,32 @@ html,body{overflow-x:clip}
   body.print-touch #doc-print .doc-page.rot{padding-top:1.5%}
   body.print-touch #doc-print .doc-page.rot img{width:74%}
 }
+
+/* Baby Rascals case study */
+.case-jumps{display:flex;flex-wrap:wrap;gap:8px 14px;margin:8px 0 0;padding:0;list-style:none}
+.case-jumps a{font-weight:700;text-decoration:none}
+.case-jumps a:hover{text-decoration:underline}
+.case-grid{display:grid;gap:16px;margin-top:8px}
+@media (min-width:760px){.case-grid{grid-template-columns:repeat(2,1fr)}}
+.case-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow)}
+.case-card h3{font-size:1.05rem;margin-bottom:.35em}
+.case-card p:last-child{margin-bottom:0}
+.case-note{background:var(--accent-soft);border-radius:var(--radius);padding:16px 18px;color:var(--ink-2);margin:8px 0 0}
+.case-note p:last-child{margin-bottom:0}
+.case-gallery{display:grid;gap:22px;margin-top:8px}
+.case-pair{display:grid;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.case-pair h3{margin:2px 2px 0}
+@media (min-width:860px){.case-pair{grid-template-columns:minmax(0,1.7fr) minmax(180px,.42fr);align-items:start}.case-pair h3,.case-pair .pair-caption{grid-column:1/-1}}
+.case-pair .shot{margin:0}
+.case-pair .phone img{width:min(100%,260px);margin-inline:auto}
+.pair-caption{margin:-4px 2px 4px;color:var(--muted);font-size:.92rem}
+@media print{
+  .case-jumps{display:none}
+  .case-grid{grid-template-columns:1fr 1fr;gap:8pt}
+  .case-card,.case-pair,.case-note{break-inside:avoid;page-break-inside:avoid;box-shadow:none}
+  .case-pair{grid-template-columns:1.4fr .5fr;gap:8pt;padding:8pt}
+  .case-pair .phone img{width:1.3in}
+}
 /* Phone print dialogs often force portrait. Rotate wide pages to fill the tall sheet on one page. Sizes use width, never vh, because phones report a different height while printing. */
 @media print and (orientation:portrait){
   #doc-print .doc-page.wide{display:block;height:0;padding:0 0 126%;overflow:hidden}
