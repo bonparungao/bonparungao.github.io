@@ -262,7 +262,7 @@ ul{margin:0;padding:0}
   .contact-list svg{color:#0f766e}
   /* Show destinations for links whose text doesn't already include them */
   .text-link[href^="http"]::after{content:" (" attr(href) ")";font-weight:500;color:#444}
-  a[href$=".pdf"]::after{content:" (bonparungao.com/Bonifer-Parungao-Resume.pdf)";font-weight:500;color:#444}
+  a[href$=".pdf"]::after{content:" (bonparungao.com/" attr(href) ")";font-weight:500;color:#444}
   .text-link span[aria-hidden]{display:none}
   .kb-card .ico{display:none}
   .kb-card{padding:10pt 12pt}
