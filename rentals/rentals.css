@@ -138,3 +138,4 @@ ul,ol{margin:0;padding:0}
 .coming-soon .cs-title{font-weight:800;color:var(--accent-strong);font-size:1.05rem}
 .coming-soon .cs-sub{color:var(--muted);font-size:.88rem}
 .top-banner{background:var(--accent);color:#fff;text-align:center;font-weight:700;font-size:.92rem;padding:9px 16px;line-height:1.35}
+.pkg-video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:center;border-radius:var(--radius-sm);background:#0f1c24;margin:4px 0 16px}
