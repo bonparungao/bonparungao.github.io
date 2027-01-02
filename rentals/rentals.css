@@ -141,3 +141,5 @@ ul,ol{margin:0;padding:0}
 .pkg-video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:center;border-radius:var(--radius-sm);background:#0f1c24;margin:4px 0 16px}
 
 .tag-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.tag-row .when{margin:0}
+
+.brand{text-decoration:none}.brand:hover{color:#0f1c24}.brand-mark{font-size:1.15rem;flex:0 0 auto}
